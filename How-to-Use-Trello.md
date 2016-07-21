@@ -5,6 +5,9 @@ It is Krieg Studios' way of keeping track and organizing all the tasks of the te
 
 Get the [full guide and tutorial here](https://trello.com/guide).
 
+## IMPORTANT
+It is **REQUIRED** that you check up on the Trello board regularly. You'll get email notifications too. Do **not** ignore them. Beware, you may be given Trello tasks at random without prior notification.
+
 # How Do I Use It?
 It may look intimidating when you first see all the cards everywhere. It's simple, you'll get used to it. And anyways, there are ways to reduce the clutter and organize it more. See **Filtering.**
 
@@ -24,8 +27,6 @@ There are four lists:
 * Done
 
 All of them are pretty self explanatory. Milestones, not done yet, doing, and finished. 
-
-It is **HIGHLY** encouraged that you check up on the Trello board regularly. You'll get email notifications too. Do **not** ignore them. 
 
 ### Using Trello on Your Phone
 You can download the Trello app on your mobile phone too. On a computer, just access it on trello.com.
