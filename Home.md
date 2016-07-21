@@ -1,12 +1,12 @@
-WELCOME
+# WELCOME
 So you're new to Krieg Studios! (Or maybe you're a veteran) Welcome to the crew, we are all extremely glad to have you in the team! 
 
 This will be a general encyclopedia for everything you need to know, a wiki page. It'll be useful for both experienced members already part of the team and newcomers.
 
-WHAT IS KRIEG STUDIOS?
+# WHAT IS KRIEG STUDIOS?
 Krieg Studios is a game developer. We consist of brilliant and enthusiastic engineers, developers, artists, designers, leaders, writers, and multi-talented individuals. We work together to create magnificent projects to amaze the world.
 
-Objective
+## Objective
 The objective is simple: create a great team to make a great game. The objective may be simple, but the procedure isn't.
 
 Culture
