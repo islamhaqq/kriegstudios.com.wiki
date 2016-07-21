@@ -1,0 +1,2 @@
+Downloading Software
+There's plenty of tools you need to download in order to properly develop a videogame, especially a modern one. There is a whole post dedicated to this. Check it out the Essential Software Tools page.
