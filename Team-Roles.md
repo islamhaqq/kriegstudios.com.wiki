@@ -1,6 +1,4 @@
-Game development involves a number of common roles as well as some overlooked ones. Small teams require members to take on multiple roles; some roles can be shared by more than one person. Since Krieg Studios isn't a big company, many of the positions won't be filled, but will be performed by members with relevant positions.
-
-Read this career directory for more information. You can also click the links on every position for more details.
+Read the [Career Directory](http://getinmedia.com/industry/games) for more information regarding each role. You can also click the links on every position for more details.
 
 # ART
 Artists create the visual elements of a game, such as characters, scenery, objects, vehicles, surface textures and clothing. The art department is responsible for not just game art but also creation of marketing material and web design. Artists need to work closely with the programmers to make sure technical requirements are met and to drive the requirements for tools. They also need to collaborate with design to make sure the look and feel of the game is met.
