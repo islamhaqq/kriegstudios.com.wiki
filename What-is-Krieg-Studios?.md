@@ -2,10 +2,15 @@
 So you're new to Krieg Studios! Welcome to the crew, we are all extremely glad to have you in the team! 
 
 # **WHAT IS KRIEG STUDIOS?**
-Krieg Studios is a game developer. We consist of brilliant and enthusiastic engineers, developers, artists, designers, leaders, writers, and multi-talented individuals. We work together to create magnificent projects to amaze the world.
+Krieg Studios is a game developer. We are a team of brilliant and enthusiastic engineers, developers, artists, designers, leaders, writers, and multi-talented individuals. We work together to create magnificent projects to amaze the world.
 
 ## Objective
 The objective is simple: create a great team to make a great game. 
+
+## Current Project
+KS is planning on working on multiple projects throughout its lifespan. However, the current and first project is the development of a virtual reality game. This is our entrance into the gaming industry; so it better be a damn fine one.
+
+
 
 ## Culture
 There is a unique, friendly, transparent, and vibrant culture in Krieg Studios that we highly encourage all members to respect. Read more in Team Policy & Rules.
