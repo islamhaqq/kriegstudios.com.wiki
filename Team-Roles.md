@@ -5,16 +5,16 @@ Read this career directory for more information. You can also click the links on
 # ART
 Artists create the visual elements of a game, such as characters, scenery, objects, vehicles, surface textures and clothing. The art department is responsible for not just game art but also creation of marketing material and web design. Artists need to work closely with the programmers to make sure technical requirements are met and to drive the requirements for tools. They also need to collaborate with design to make sure the look and feel of the game is met.
 
-### Art director
+##### Art Director
 The art director at a game studio is responsible for reviewing all art assets for quality and continuity with the Creative Director's vision. This person supervises teams of artists, animators, and designers from concept to ship date. He or she is ultimately responsible for the aesthetics of the finished game.
-Hyun Pak
+* Hyun Pak
 
 ## Character Art
 
-### Lead Character Artist
+##### Lead Character Artist
 The lead character artist works under the supervision of the Art Director and Creative Director to lead the team of character artists in the creation of art assets and maintains the established aesthetic of the characters through the production process. The lead is both the artistic foreman and the technical master of the department. This person sets the tone for character creation and guides his or her staff in the continued development of their techniques.
 
-### Character Artist
+##### Character Artist
 Video game graphics have evolved tremendously from the roving, pixelated yellow dot to the sophisticated 3-D characters in Modern Warfare. Studios rely on the artistic talents of character artists to drive the visual quality of the game, whether specializing in realistic human characters or amorphous creatures from another planet. The modern gamer is not satisfied with a good story and entertaining functionality alone—today’s player expects stunning art.
 * Rei Nagaoka
 * Gabriel Volk
@@ -23,10 +23,10 @@ Video game graphics have evolved tremendously from the roving, pixelated yellow 
 
 ## Environment
 
-### Lead Environment Artist
+##### Lead Environment Artist
 The lead environment artist works under the management of the Art Director, and is responsible for supervising the staff of environment artists, tasked with supervising the creation of in-game scenery and assets like props, vehicles, buildings, and other architecture. Collaborates with Creative Director.
 
-### Environment Artist
+##### Environment Artist
 Games like the Final Fantasy series and Fable II are known for their exceptionally vivid environments. Video games present artists and designers with remarkable freedom to imagine expansive worlds that enhance the player’s experience and envelop the audience in a truly immersive universe.
 Rei Nagaoka
 Gabriel Volk
@@ -34,26 +34,27 @@ Nasibul
 
 ## Animation
 
-### Lead Animator
+##### Lead Animator
 The lead animator at a game development studio is a mentor to the junior staff who guides and tutors the artists in evolving and developing their talent. This person is also the right hand of the animation director in supervising the staff toward completion of animation assets in a timely, efficient manner.
 
-### Animator
+##### Animator
 Video game animators, like cartoon animators, are responsible for portraying movement and behavior. They bring to life characters and creatures, and apply their skills to objects, scenery, and environmental effects. Whether the game is as stylized asBatman: Arkham Asylum or a photorealistic stunner such as Modern Warfare, animators must create emotionally believable characters that allow the player to interact with the game in a realistic way. The way a tank traverses the terrain or Harley Quinn climbs the stairs must precisely mimic movement in real life.
 * Rei Nagaoka
 * Gabriel Volk
 
 ## Texture
 
-### Texture artist
+##### Texture artist
 Animation has come a long way since the days of plain white walls and two-dimensional cartoon characters. Today’s animation features deep, rich textures that make walls appear real, faces look lifelike, and even fantasy monsters seem like they could really be waiting under your bed. Much of this textural detail is thanks to the texture artist, also known as a texture painter, whose graphic art is used to define the surface qualities of a 3-D computer model. Most of the textures created by texture artists are used in video games, films, and television shows.
-Rei Nagaoka
-Gabriel Volk
+* Rei Nagaoka
+* Gabriel Volk
 
 Cinematics
 
-Cinematics Director
+##### Cinematics Director
 
-cinematics designer
+##### Cinematics Designer
+***
 
 DESIGN
 The designer has the final say on decisions and is the go to if people are unsure. They also maintain the game design document to unify the team. A wiki is a great way to collaborate on the design document.
