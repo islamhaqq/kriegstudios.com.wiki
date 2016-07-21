@@ -1,1 +1,1 @@
-If this wiki is missing something important, please request an addition to the Technical Writer. If there is a mistake, report it. If you want to participate in editing/writing the wiki, contact Syed.
+If this wiki is missing something important, please request an addition to the Technical Writer. If there is a mistake, report it. If you want to participate in editing/writing the wiki, make a GitHub account and contact Syed.
