@@ -2,49 +2,49 @@ Game development involves a number of common roles as well as some overlooked on
 
 Read this career directory for more information. You can also click the links on every position for more details.
 
-ART
+# ART
 Artists create the visual elements of a game, such as characters, scenery, objects, vehicles, surface textures and clothing. The art department is responsible for not just game art but also creation of marketing material and web design. Artists need to work closely with the programmers to make sure technical requirements are met and to drive the requirements for tools. They also need to collaborate with design to make sure the look and feel of the game is met.
 
-Art director
+### Art director
 The art director at a game studio is responsible for reviewing all art assets for quality and continuity with the Creative Director's vision. This person supervises teams of artists, animators, and designers from concept to ship date. He or she is ultimately responsible for the aesthetics of the finished game.
 Hyun Pak
 
-Character Art
+## Character Art
 
-Lead Character Artist
+### Lead Character Artist
 The lead character artist works under the supervision of the Art Director and Creative Director to lead the team of character artists in the creation of art assets and maintains the established aesthetic of the characters through the production process. The lead is both the artistic foreman and the technical master of the department. This person sets the tone for character creation and guides his or her staff in the continued development of their techniques.
 
-Character Artist
+### Character Artist
 Video game graphics have evolved tremendously from the roving, pixelated yellow dot to the sophisticated 3-D characters in Modern Warfare. Studios rely on the artistic talents of character artists to drive the visual quality of the game, whether specializing in realistic human characters or amorphous creatures from another planet. The modern gamer is not satisfied with a good story and entertaining functionality alone—today’s player expects stunning art.
-Rei Nagaoka
-Gabriel Volk
-Ville Kokkarinen
-RJ
+* Rei Nagaoka
+* Gabriel Volk
+* Ville Kokkarinen
+* RJ
 
-Environment
+## Environment
 
-Lead Environment Artist
+### Lead Environment Artist
 The lead environment artist works under the management of the Art Director, and is responsible for supervising the staff of environment artists, tasked with supervising the creation of in-game scenery and assets like props, vehicles, buildings, and other architecture. Collaborates with Creative Director.
 
-Environment Artist
+### Environment Artist
 Games like the Final Fantasy series and Fable II are known for their exceptionally vivid environments. Video games present artists and designers with remarkable freedom to imagine expansive worlds that enhance the player’s experience and envelop the audience in a truly immersive universe.
 Rei Nagaoka
 Gabriel Volk
 Nasibul
 
-Animation
+## Animation
 
-Lead Animator
+### Lead Animator
 The lead animator at a game development studio is a mentor to the junior staff who guides and tutors the artists in evolving and developing their talent. This person is also the right hand of the animation director in supervising the staff toward completion of animation assets in a timely, efficient manner.
 
-Animator
+### Animator
 Video game animators, like cartoon animators, are responsible for portraying movement and behavior. They bring to life characters and creatures, and apply their skills to objects, scenery, and environmental effects. Whether the game is as stylized asBatman: Arkham Asylum or a photorealistic stunner such as Modern Warfare, animators must create emotionally believable characters that allow the player to interact with the game in a realistic way. The way a tank traverses the terrain or Harley Quinn climbs the stairs must precisely mimic movement in real life.
-Rei Nagaoka
-Gabriel Volk
+* Rei Nagaoka
+* Gabriel Volk
 
-Texture
+## Texture
 
-Texture artist
+### Texture artist
 Animation has come a long way since the days of plain white walls and two-dimensional cartoon characters. Today’s animation features deep, rich textures that make walls appear real, faces look lifelike, and even fantasy monsters seem like they could really be waiting under your bed. Much of this textural detail is thanks to the texture artist, also known as a texture painter, whose graphic art is used to define the surface qualities of a 3-D computer model. Most of the textures created by texture artists are used in video games, films, and television shows.
 Rei Nagaoka
 Gabriel Volk
@@ -158,21 +158,22 @@ Bridging the technology gap between game artists and programmers, the technical 
 
 Technical Artist
 Something of a hybrid between an artist and a programmer is the video game technical artist. This person works under the direction of the Art Director and Technical Art Director, and is responsible for the systems and tools associated with creating and porting art assets.
-Nasibul
+* Nasibul Hossain
 
 Technical Writer
 Working closely with the software engineers and systems engineers, technical writers are responsible for creating numerous forms of documentation; these include online help pages, user manuals, internal design specifications, and similar publications. Their primary task is to distill large amounts of technical instruction and jargon into clear, detailed documents that accurately describe the functions and components of pertinent technologies.
+* Yoser Asitimbay
 
 AUDIO
 Often overlooked, sound is vitally important to give atmosphere to the game. Sound should not be left to the last minute as it will feel disconnected and won’t add as much to the game. The programmers should build the infrastructure for the sound early to allow experimentation.
 
 Lead Audio Engineer
 Every piece of audio embedded in a game passes through the hands of the audio lead. This person is responsible for compiling and designing sound effects, background score, and other audio assets that create a rich, fully immersive experience for the player.
+* Rajik
 
 Audio Engineer
 Games Audio Engineers create the soundtrack for a game, including music, sound effects, character voices and spoken instructions
-Rajik
-Denis
+* Denis
 
 MARKETING
 
@@ -183,12 +184,12 @@ Public Relations
 
 Social Media Manager
 Social networking sites are the new frontier of marketing, as most major consumer brands have implemented a social-networking presence online. The same is true for video games. At first, fans went online to bash or praise a new release, discuss game-play tactics, and look for cheats. Now the game developers and publishers are actively seeking your participation and conversation to grow their titles through your Twitter, Facebook, MySpace, and Tumblr accounts. But the Internet is vast. With new blogs and networking sites popping up constantly, companies require a web guru to keep tabs on it all: the social media manager.
-Yoser Asitimbay
+* Yoser Asitimbay
 
 Community Manager
 The primary role of the community manager for a brand or company’s website is to cultivate a thriving, active membership through positive interaction. He or she engages visitors to the website and forums, creating excitement around the products and encouraging lively conversation between members. This person is also the online authority on the brand and moderates the community with attention to the vibe and personality of the company he or she represents.
 
-publicity director
+### PUBLICITY DIRECTOR
 Publicity, in terms of the larger marketing strategy, encompasses all free advertising gained through the mention of the product or brand through written reviews, news stories, or other radio, television, web, or print media. The director of publicity is responsible for the development of the overall publicity strategy concerning the client and is accountable for managing a staff of publicists assigned to manage the accounts of individual clients.
 
 Publicist
