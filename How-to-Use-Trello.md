@@ -35,6 +35,7 @@ You can download the Trello app on your mobile phone too. On a computer, just ac
 The Trello board has a ton of cards everywhere and it can get confusing. You can filter the board to only show cards that you are assigned to.
 
 ![test](http://i.imgur.com/ryTp3d1.png)
+
 [pic](http://i.imgur.com/zF6vNG6.png)
 
 Then all of a sudden, all the cards that aren't assigned to you disappear! Now you can keep track of all the things **YOU** have to do!
