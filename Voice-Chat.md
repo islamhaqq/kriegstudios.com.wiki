@@ -33,3 +33,5 @@ It is _**HIGHLY**_ recommended everyone attends these Krieg Studios hosted offic
 1. If you want to talk about non-work related stuff, go to the "Random" channel. Similar to Slack
 2. Use BRB & AFK channels to alert teammates of your status
 3. Playing games together is _**encouraged**_. But just play it on the gaming channel
+4. It is _**HIGHLY**_ recommended everyone attends KS official game sessions. Schedules would be posted everywhere. 
+5. Krieg Studios will be hosting regular meetings. Attending them is _**REQUIRED**_.
