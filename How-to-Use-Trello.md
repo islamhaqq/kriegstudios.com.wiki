@@ -36,8 +36,7 @@ The Trello board has a ton of cards everywhere and it can get confusing. You can
 
 ![test](http://i.imgur.com/ryTp3d1.png)
 
-Click your name
-[pic](http://i.imgur.com/zF6vNG6.png)
+Click your name ![]([pic](http://i.imgur.com/zF6vNG6.png))
 
 Then all of a sudden, all the cards that aren't assigned to you disappear! Now you can keep track of all the things **YOU** have to do!
 
