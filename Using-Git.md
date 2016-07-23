@@ -45,16 +45,63 @@ Since we are using two Git repo hosting services, GitHub and GitLab, you'll need
 3. On GitHub, you need to accept the invite. On GitLab, you are automatically accepted.
 
 ## Visiting the Repositories Online
-[On GitHub](https://github.com/KriegStudios)
-[On GitLab](https://gitlab.com/SyedAman/ks-vr-game)
+This is where all the magic is located. You can see the history of the whole Krieg Studios game project. You can see everything here:
+* [On GitHub](https://github.com/KriegStudios)
+* [On GitLab](https://gitlab.com/SyedAman/ks-vr-game)
 
 ## Downloading Git
-In order to actually use the Git repository you now have access to, you need to download Git. 
+You may look at the repositories online, but you can't actually use it. In order to actually use the Git repository you now have access to, you need to download Git. 
 
 1. Download Git on Git's [main website](https://git-scm.com/downloads). Download the latest version and make sure its for the right operating system.
-2. Make sure to download Git Bash along with 
-2. When the Installer asks if you want to download to all users, make sure to check that box; on Windows, this will install Git in Program Files instead of Users.
-3. When it asks to add to PATH, also check the box. This will allow the ```$git``` command to be used on terminals.
+2. Make sure to download Git Bash along with the command line
+3. On Windows, when the Installer asks if you want to download to all users, make sure to check that box; this will install Git in Program Files instead of Users.
+4. When it asks to add to PATH, also check the box. This will allow the ```$git``` command to be used on terminals.
+
+On Windows, Git Bash, Git CMD, and Git GUI should now be downloaded! Git Bash is all you need. Unfortunately Git Bash may seem a bit intimidated and scary, especially if you're not much of a programmer. But don't worry, its actually very easy to use.
+
+## Using Git Bash
+Okay. So take a deep breath.
+
+Git Bash is basically a Unix terminal. Unix is an ancient operating system that Linux and Mac is based off of. This terminal is found in Linux and Mac computers. So these commands will seem foreign to many of you. 
+
+Note: Git is _**NOT**_ the same thing as the Unix Terminal. The Unix Terminal just lets you use Git. Git is like any other program, except you need to use the Unix Terminal to use it properly.
+
+### Useful Commands
+Now. Since this is a Unix terminal we're dealing with, there are tons of commands. A lot of these commands are Unix commands, and a lot of them are Git commands. 
+
+Note: ```$``` means its a command line, not code. ```$``` means something you type into the terminal.
+
+Git commands look like this.
+```
+$ git blah blah blah blah
+$ git clone blah blah blah
+$ git init
+$ git checkout blah blah
+$ git commit blah blah
+```
+
+Unix commands look like this:
+```
+$ cd blah blah
+$ ls
+$ mkdir blah blah
+```
+
+```
+$ // this means its a command line
+$ cd // this is a Unix command since "git" isn't proceeding it
+$ git clone // this is a Git command since "git" is proceeding it
+```
+
+Notice the difference?
+
+#### Basic Unix Comamnds
+```
+$ cd /c/users/syedn/documents/'unreal projects'
+$ mkdir KriegStudiosGitRepo
+$ cd KriegStudiosGitRepo
+$ git clone
+
 
 ## Configuring Git
 ### Email and Name
