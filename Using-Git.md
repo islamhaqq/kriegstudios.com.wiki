@@ -1,0 +1,50 @@
+# What is Git?
+> "_By far, the most widely used modern version control system in the world today is Git. Git is a mature, actively maintained open source project originally developed in 2005 by Linus Torvalds, the famous creator of the Linux operating system kernel. A staggering number of software projects rely on Git for version control, including commercial projects as well as open source. Developers who have worked with Git are well represented in the pool of available software development talent and it works well on a wide range of operating systems and IDEs (Integrated Development Environments)._" — Atlassian
+
+## Learning About Git
+Long story short, Git makes the lives of developers easier by making collaborating with a large team easier. It's industry standard, so learning it is essential. Krieg Studios will be using Git for everything: the website, the gameplay programming, the maps, even the art assets (maybe), UE4, pretty much the whole game project.
+
+Everything about Git is on their [documentations](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwibueC_54nOAhUKJh4KHRD3DvgQFgghMAA&url=https%3A%2F%2Fgit-scm.com%2Fdocumentation&usg=AFQjCNGgHEIrx5ZOhLUJg4kDIGuWr4MTRg&sig2=PP2xNip6sGmfzOwwZS_rzQ) in the main site. Don't depend on this wiki; this wiki is just to point you in the right direction. 
+
+## How Does Git Work?
+Check out the [Git basics on their website](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics). This tells you how Git works. 
+
+It's a tree. There's one main branch, usually called Master. Let's call Master a trunk for the analogy's purpose. Then there are other branches that branch out from Master. Shit going in random directions, who knows. Some break, some are successful, some contribute to the tree, some are failures. 
+
+Master is the main code, generally. And the branches are work in progress stuff. You, as a fellow Krieg Studios member, will be making tons of branches. Each branch would correspond to the problem you are solving. For example, if you want to make the first level, you can call the new branch FirstLevel. Let's say you absolutely screw up the first level and this crashes the entire game. Well not to worry! You have a branch, so if a branch breaks off a tree, it's not a big deal. Is this starting to make sense?
+
+Branches are a risk-free way of breaking, testing, and innovating the main code. This is where _Pull Requests_ and _Merging_ come into play. Every time you are done with your branch and you think it is worthy of being added to the official code, then you create a pull request: requesting Master to merge your branch into Master. The branch becomes one with the master, and now you can delete your branch.
+
+But what if someone pull requests a broken branch and then it gets merged? Uh oh. Nah, not a big deal. Just delete the commit. A commit by the way means a change someone made. Git is a version/source control system; this means it keeps track of the history of changes and you can alter that history however way you want.
+
+Git is non-centralized, which means there's no central server hosting all the files. That's what makes it so cool. It's like a little digital purse that keeps an **ENTIRE** project's worth of code in it. And then you can take this little purse around with you everywhere and give it to people, and it'll keep track of everyone's changes. Everything is compressed in a tiny .git file, its marvelous. You want to move repository to a different folder? Go ahead, just move the .git folder elsewhere and type ```$ git pull.``` Watch as all the files appear from thin air.
+
+Git is easy to learn but damn hard to use if you don't know how it works. You **WILL** screw something up if you don't have a good understanding of how it works. If you need help, all the questions you're asking are already answered on the internet such as on StackOverflow. If you need further clarification, feel free to ask your teammates.
+
+# Git Hosting Services
+## GitHub
+> "_GitHub is a Git repository hosting service, but it adds many of its own features. While Git is a command line tool, GitHub provides a Web-based graphical interface. It also provides access control and several collaboration features, such as a wikis and basic task management tools for every project._" — GitHub
+
+GitHub is the most popular Git repository hosting service out there. Krieg Studios intends to only use GitHub but GitLab offers a 
+
+## GitLab
+
+# Downloading Git
+1. Download Git on Git's [main website](https://git-scm.com/downloads). Download the latest version and make sure its for the right operating system. 
+2. When the Installer asks if you want to download to all users, make sure to check that box; this will install Git in Program Files instead of Users on Windows. 
+3. When it asks to add to PATH, also check the box. This will allow the ```$git``` command to be used on terminals.
+
+# Configuring Git
+## Email and Name
+Read [how to set up Git](https://help.github.com/articles/set-up-git/). This will show you how to configure Git with your email and your name (not your username). Make sure this email corresponds with the email you will use signing up to GitHub or GitLab.
+```
+$ git config --global user.name "YOUR NAME"
+$ git config --global user.email "YOUR EMAIL ADDRESS"
+```
+
+## Caching your Credentials
+We use HTTPS secured repositories. This requires you to [cache your credentials in Git](https://help.github.com/articles/caching-your-github-password-in-git/):
+```
+$ git config --global credential.helper wincred
+```
+
