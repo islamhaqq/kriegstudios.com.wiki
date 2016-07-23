@@ -10,6 +10,7 @@ Everything about Git is on their [documentations](https://www.google.com/url?sa=
 ## How Does Git Work?
 Check out the [Git basics on their website](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics). This tells you how Git works. 
 
+### Tree Analogy
 It's a tree. There's one main branch, usually called Master. Let's call Master a trunk for the analogy's purpose. Then there are other branches that branch out from Master. Shit going in random directions, who knows. Some break, some are successful, some contribute to the tree, some are failures. Some branches are coming out of other branches. Some branches break off from the whole tree and make a tree for itself.
 
 Master is the main code, generally. And the branches are work in progress stuff. You, as a fellow Krieg Studios member, will be making tons of branches. Each branch would correspond to the problem you are solving. For example, if you want to make the first level, you can call the new branch FirstLevel. Let's say you absolutely screw up the first level and this crashes the entire game. Well not to worry! You have a branch, so if a branch breaks off a tree, it's not a big deal. Is this starting to make sense?
@@ -22,33 +23,49 @@ Git is non-centralized, which means there's no central server hosting all the fi
 
 Git is easy to learn but damn hard to use if you don't know how it works. You **WILL** screw something up if you don't have a good understanding of how it works. If you need help, all the questions you're asking are already answered on the internet such as on StackOverflow. If you need further clarification, feel free to ask your teammates.
 
-# Git Hosting Services
+## Git Hosting Services
 In order to use Git as a team, we obviously need some kind of network like the internet or a LAN. This is where hosting services come into play. Git is obviously really popular, so there are bound to be lots of hosting services. But there are a few very popular ones.
 
-## GitHub
+### GitHub
 > "_GitHub is a Git repository hosting service, but it adds many of its own features. While Git is a command line tool, GitHub provides a Web-based graphical interface. It also provides access control and several collaboration features, such as a wikis and basic task management tools for every project._" — GitHub
 
 GitHub is the most popular Git repository hosting service out there. There's a gigantic community there. Krieg Studios ideally intends to only use GitHub but GitLab offers a better free package (more LFS, Large File Storage). Currently the website is being worked on and hosted in GitHub right [here](https://github.com/KriegStudios/KriegStudios).
 
-## GitLab
+### GitLab
 Its almost the same thing as GitHub, just a little different. The community is smaller, but they offer 10GB worth of LFS unlike GitHub's 1GB.
 
-# Downloading Git
-1. Download Git on Git's [main website](https://git-scm.com/downloads). Download the latest version and make sure its for the right operating system. 
-2. When the Installer asks if you want to download to all users, make sure to check that box; this will install Git in Program Files instead of Users on Windows. 
+# Getting Started Working on the Game
+Yeah yeah, you know how Git works and you want to get started. So how do you do it?
+
+## Gain Access to KS Repositories by Making an Account
+Since we are using two Git repo hosting services, GitHub and GitLab, you'll need to make accounts for both. Krieg Studios' repository is privately hosted in GitHub and GitLab. So in order to gain access to them to start collaborating, you need to make an account to get started.
+
+1. Make an account for GitHub and as well as GitLab.
+2. Message Syed and give him your username so you may be added to the repo.
+3. On GitHub, you need to accept the invite. On GitLab, you are automatically accepted.
+
+## Visiting the Repositories Online
+[On GitHub](https://github.com/KriegStudios)
+[On GitLab](https://gitlab.com/SyedAman/ks-vr-game)
+
+## Downloading Git
+In order to actually use the Git repository you now have access to, you need to download Git. 
+
+1. Download Git on Git's [main website](https://git-scm.com/downloads). Download the latest version and make sure its for the right operating system.
+2. Make sure to download Git Bash along with 
+2. When the Installer asks if you want to download to all users, make sure to check that box; on Windows, this will install Git in Program Files instead of Users.
 3. When it asks to add to PATH, also check the box. This will allow the ```$git``` command to be used on terminals.
 
-# Configuring Git
-## Email and Name
+## Configuring Git
+### Email and Name
 Read [how to set up Git](https://help.github.com/articles/set-up-git/). This will show you how to configure Git with your email and your name (not your username). Make sure this email corresponds with the email you will use signing up to GitHub or GitLab.
 ```
 $ git config --global user.name "YOUR NAME"
 $ git config --global user.email "YOUR EMAIL ADDRESS"
 ```
 
-## Caching your Credentials
+### Caching your Credentials
 We use HTTPS secured repositories. This requires you to [cache your credentials in Git](https://help.github.com/articles/caching-your-github-password-in-git/):
 ```
 $ git config --global credential.helper wincred
 ```
-
