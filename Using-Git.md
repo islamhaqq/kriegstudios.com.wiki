@@ -1,15 +1,16 @@
 # What is Git?
 > "_By far, the most widely used modern version control system in the world today is Git. Git is a mature, actively maintained open source project originally developed in 2005 by Linus Torvalds, the famous creator of the Linux operating system kernel. A staggering number of software projects rely on Git for version control, including commercial projects as well as open source. Developers who have worked with Git are well represented in the pool of available software development talent and it works well on a wide range of operating systems and IDEs (Integrated Development Environments)._" — Atlassian
 
-## Learning About Git
 Long story short, Git makes the lives of developers easier by making collaborating with a large team easier. It's industry standard, so learning it is essential. Krieg Studios will be using Git for everything: the website, the gameplay programming, the maps, even the art assets (maybe), UE4, pretty much the whole game project.
 
-Everything about Git is on their [documentations](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwibueC_54nOAhUKJh4KHRD3DvgQFgghMAA&url=https%3A%2F%2Fgit-scm.com%2Fdocumentation&usg=AFQjCNGgHEIrx5ZOhLUJg4kDIGuWr4MTRg&sig2=PP2xNip6sGmfzOwwZS_rzQ) in the main site. Don't depend on this wiki; this wiki is just to point you in the right direction. 
+## Learning About Git
+Everything about Git is on their [documentations](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwibueC_54nOAhUKJh4KHRD3DvgQFgghMAA&url=https%3A%2F%2Fgit-scm.com%2Fdocumentation&usg=AFQjCNGgHEIrx5ZOhLUJg4kDIGuWr4MTRg&sig2=PP2xNip6sGmfzOwwZS_rzQ) in the main site. Don't depend on this wiki; this wiki is just to point you in the right direction and give you quick answers. Most certainly, every question you have about Git is already asked in the internet and addressed.
+
 
 ## How Does Git Work?
 Check out the [Git basics on their website](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics). This tells you how Git works. 
 
-It's a tree. There's one main branch, usually called Master. Let's call Master a trunk for the analogy's purpose. Then there are other branches that branch out from Master. Shit going in random directions, who knows. Some break, some are successful, some contribute to the tree, some are failures. 
+It's a tree. There's one main branch, usually called Master. Let's call Master a trunk for the analogy's purpose. Then there are other branches that branch out from Master. Shit going in random directions, who knows. Some break, some are successful, some contribute to the tree, some are failures. Some branches are coming out of other branches. Some branches break off from the whole tree and make a tree for itself.
 
 Master is the main code, generally. And the branches are work in progress stuff. You, as a fellow Krieg Studios member, will be making tons of branches. Each branch would correspond to the problem you are solving. For example, if you want to make the first level, you can call the new branch FirstLevel. Let's say you absolutely screw up the first level and this crashes the entire game. Well not to worry! You have a branch, so if a branch breaks off a tree, it's not a big deal. Is this starting to make sense?
 
@@ -22,12 +23,15 @@ Git is non-centralized, which means there's no central server hosting all the fi
 Git is easy to learn but damn hard to use if you don't know how it works. You **WILL** screw something up if you don't have a good understanding of how it works. If you need help, all the questions you're asking are already answered on the internet such as on StackOverflow. If you need further clarification, feel free to ask your teammates.
 
 # Git Hosting Services
+In order to use Git as a team, we obviously need some kind of network like the internet or a LAN. This is where hosting services come into play. Git is obviously really popular, so there are bound to be lots of hosting services. But there are a few very popular ones.
+
 ## GitHub
 > "_GitHub is a Git repository hosting service, but it adds many of its own features. While Git is a command line tool, GitHub provides a Web-based graphical interface. It also provides access control and several collaboration features, such as a wikis and basic task management tools for every project._" — GitHub
 
-GitHub is the most popular Git repository hosting service out there. Krieg Studios intends to only use GitHub but GitLab offers a 
+GitHub is the most popular Git repository hosting service out there. There's a gigantic community there. Krieg Studios ideally intends to only use GitHub but GitLab offers a better free package (more LFS, Large File Storage). Currently the website is being worked on and hosted in GitHub right [here](https://github.com/KriegStudios/KriegStudios).
 
 ## GitLab
+Its almost the same thing as GitHub, just a little different. The community is smaller, but they offer 10GB worth of LFS unlike GitHub's 1GB.
 
 # Downloading Git
 1. Download Git on Git's [main website](https://git-scm.com/downloads). Download the latest version and make sure its for the right operating system. 
