@@ -95,17 +95,23 @@ $ git clone // this is a Git command since "git" is proceeding it
 
 Notice the difference?
 
-#### Basic Unix Comamnds
+#### Basic Unix Commands
 ```
-$ cd /c/users/syedn/documents/'unreal projects'
-$ mkdir KriegStudiosGitRepo
-$ cd KriegStudiosGitRepo
-$ git clone
+$ cd /c/users/syedn/documents/'unreal projects' // cd changes directory throughout your computer
+$ mkdir KriegStudiosGitRepo // mkdir makes a new folder
+$ cd KriegStudiosGitRepo // this changes the directory to the specified folder
+```
 
+### Basic Git Commands
+```
+$ git clone git@gitlab.com:SyedAman/ks-vr-game.git // this clones the UE4 project onto your local computer
+$ git checkout -b NewBranch // this makes a new branch with -b called NewBranch and then switches to it using checkout
+```
 
 ## Configuring Git
 ### Email and Name
 Read [how to set up Git](https://help.github.com/articles/set-up-git/). This will show you how to configure Git with your email and your name (not your username). Make sure this email corresponds with the email you will use signing up to GitHub or GitLab.
+
 ```
 $ git config --global user.name "YOUR NAME"
 $ git config --global user.email "YOUR EMAIL ADDRESS"
@@ -113,6 +119,7 @@ $ git config --global user.email "YOUR EMAIL ADDRESS"
 
 ### Caching your Credentials
 We use HTTPS secured repositories. This requires you to [cache your credentials in Git](https://help.github.com/articles/caching-your-github-password-in-git/):
+
 ```
 $ git config --global credential.helper wincred
 ```
