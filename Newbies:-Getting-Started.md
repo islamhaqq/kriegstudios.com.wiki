@@ -6,3 +6,6 @@ We suggest first getting familiar with Krieg Studios in [What is Krieg Studios](
 
 Welcome you Newbies THE ONLY ONE RULE U NEED TO FOLLOW! 
 Don't mess with REM shes Alejandro's waifu 
+Oh the second rule is to always pet Muhsinun-chan If he gets angry use catnip
+The 3rd rule is that Always be happy don't overwork nor pass out you never know what he might do to you lol
+That said enjoy!
