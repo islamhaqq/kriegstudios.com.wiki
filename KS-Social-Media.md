@@ -1,0 +1,6 @@
+Twitter
+Reddit
+YouTube
+Facebook
+Kickstarter
+Instagram
