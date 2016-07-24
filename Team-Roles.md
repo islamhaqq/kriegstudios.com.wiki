@@ -1,5 +1,8 @@
 Read the [Career Directory](http://getinmedia.com/industry/games) for more information regarding each role. You can also click the links on every position for more details.
 
+_**NOTE:**_ All leadership roles were removed on 7.24.16 in order to promote more collaboration.
+
+***
 # ART
 Artists create the visual elements of a game, such as characters, scenery, objects, vehicles, surface textures and clothing. The art department is responsible for not just game art but also creation of marketing material and web design. Artists need to work closely with the programmers to make sure technical requirements are met and to drive the requirements for tools. They also need to collaborate with design to make sure the look and feel of the game is met.
 
@@ -11,14 +14,18 @@ Video game graphics have evolved tremendously from the roving, pixelated yellow 
 * Gabriel Volk
 * Ville Kokkarinen
 * RJ
+* Hyun Pak
+* Syed Aman
 
 ## Environment
 
 ##### Environment Artist
 Games like the Final Fantasy series and Fable II are known for their exceptionally vivid environments. Video games present artists and designers with remarkable freedom to imagine expansive worlds that enhance the player’s experience and envelop the audience in a truly immersive universe.
-Rei Nagaoka
-Gabriel Volk
-Nasibul
+* Rei Nagaoka
+* Gabriel Volk
+* Nasibul
+* Hyun Pak
+* Syed Aman
 
 ## Animation
 
@@ -26,6 +33,8 @@ Nasibul
 Video game animators, like cartoon animators, are responsible for portraying movement and behavior. They bring to life characters and creatures, and apply their skills to objects, scenery, and environmental effects. Whether the game is as stylized asBatman: Arkham Asylum or a photorealistic stunner such as Modern Warfare, animators must create emotionally believable characters that allow the player to interact with the game in a realistic way. The way a tank traverses the terrain or Harley Quinn climbs the stairs must precisely mimic movement in real life.
 * Rei Nagaoka
 * Gabriel Volk
+* Hyun pak
+* Syed Aman
 
 ## Texture
 
@@ -33,50 +42,55 @@ Video game animators, like cartoon animators, are responsible for portraying mov
 Animation has come a long way since the days of plain white walls and two-dimensional cartoon characters. Today’s animation features deep, rich textures that make walls appear real, faces look lifelike, and even fantasy monsters seem like they could really be waiting under your bed. Much of this textural detail is thanks to the texture artist, also known as a texture painter, whose graphic art is used to define the surface qualities of a 3-D computer model. Most of the textures created by texture artists are used in video games, films, and television shows.
 * Rei Nagaoka
 * Gabriel Volk
+* Hyun Pak
+* Syed Aman
 
 Cinematics
 
-##### Cinematics Director
-
 ##### Cinematics Designer
+* Syed Aman
+
 ***
 
-DESIGN
+# DESIGN
 The designer has the final say on decisions and is the go to if people are unsure. They also maintain the game design document to unify the team. A wiki is a great way to collaborate on the design document.
 
-Game Design
+## Game Design
 
-Game Designer
+##### Game Designer
 Game Designers devise what a game consists of and how it plays, defining all the core elements
-Rei Nagaoka
-Gabriel Volk
+* Rei Nagaoka
+* Gabriel Volk
+* Syed Aman
 
-Multiplayer game designer
+##### Multiplayer game designer
 Since the rise of online gaming, most video game studios need talented designers who specialize in multiplayer gaming. Multiplayer game designers develop the online and offline components of MPGs, including mapping out the levels, play modes, and character models available to players.
-Muhsinun Chowdhury
+* Muhsinun Chowdhury
+* Syed Aman
 
-Game Writing
-The game writing team collaborates closely with the design team in order to portray the vision of the Creative Director.
-
-Story writer
+##### Story writer
 Story has become an integral part of creating an exciting gameplay experience; to craft a rich, compelling narrative, game developers employ writers (in-house or freelance) to collaborate with the design team from concept to shipment.
-Muhsinun Chowdhury
+* Muhsinun Chowdhury
+* Syed Aman
 
-mission designer
+##### Mission Designer
 Every hero needs a mission—to save the princess, to capture the bad guy, to lead a team of post-apocalyptic survivors against a rabid population of mutant vampire zombie soldiers. The options are endless, and it is the job of a mission designer to understand how these scenarios will translate into interesting gameplay and design accordingly. Mission designers determine the objectives within a level, as well as how the game’s storyline and gameplay mechanics are tied to the overall progression of the player.
-Muhsinun Chowdhury
+* Muhsinun Chowdhury
+* Syed Aman
 
 Scriptwriter
 To help drive a game's story, a scriptwriter constructs compelling dialogue for the video game's cutscenes and during gameplay. The goal is to create a story that draws you in, with escalating action that gamers will find challenging.
-Muhsinun Chowdhury
+* Muhsinun Chowdhury
+* Syed Aman
 
 Level Design
 
 Level Designer
 Level design, like the larger task of game development, is a collaborative process that integrates art assets, script elements, character interaction, and environment layout to create an exciting player experience. The job of the level designer is not simply to conceive of an idea for a level, but to take that idea and fully realize it in the 3-D environment.
-Nasibul
-Atiar Rahman
-Alejandro Javier
+* Nasibul
+* Atiar Rahman
+* Alejandro Javier
+* Syed Aman
 
 PROGRAMMING
 Programming on an independent team is about more than just game development. The programming department will be responsible for tools and website development. They will also have to handle the creation of the installer.
@@ -85,20 +99,23 @@ Gameplay Programming
 
 Gameplay Programmer
 Game Programmers design and write the computer code that runs and controls a game
-Masrour Basith
-Tartil Chowdhury
-Amin
-Nasibul
+* Masrour Basith
+* Tartil Chowdhury
+* Amin
+* Nasibul
+* Syed Aman
 
 Web Development
 
 Front end web developer
-Muhsinun Chowdhury
-Tartil Chowdhury
+* Muhsinun Chowdhury
+* Tartil Chowdhury
+* Syed Aman
 
 Back end web developer
-Muhsinun Chowdhury
-Tartil Chowdhury
+* Muhsinun Chowdhury
+* Tartil Chowdhury
+* Syed Aman
 
 DevOps Engineer
 Responsible for creating an online infrastructure for a game, and ensuring the stability and security of the web services.
@@ -108,7 +125,8 @@ Without QA the game will be unplayable.  QA is another area that is good to shar
 
 QA Tester
 People really do get paid to play video games: Quality assurance technicians, more commonly called game testers, help programmers and designers identify those obnoxious bugs that inevitably pop up during the development of a video game. Testers have a meticulous attention to detail, are compulsively methodical, and have the remarkable patience to repetitively play through a game to pick out every possible glitch—long after the initial novelty of the experience has passed.
-Muhsinun Chowdhury
+* Muhsinun Chowdhury
+* Syed Aman
 
 PRODUCTION
 
@@ -126,10 +144,12 @@ TECHNICAL  ART
 Technical Artist
 Something of a hybrid between an artist and a programmer is the video game technical artist. This person works under the direction of the Art Director and Technical Art Director, and is responsible for the systems and tools associated with creating and porting art assets.
 * Nasibul Hossain
+* Syed Aman
 
 Technical Writer
 Working closely with the software engineers and systems engineers, technical writers are responsible for creating numerous forms of documentation; these include online help pages, user manuals, internal design specifications, and similar publications. Their primary task is to distill large amounts of technical instruction and jargon into clear, detailed documents that accurately describe the functions and components of pertinent technologies.
 * Yoser Asitimbay
+* Syed Aman
 
 AUDIO
 Often overlooked, sound is vitally important to give atmosphere to the game. Sound should not be left to the last minute as it will feel disconnected and won’t add as much to the game. The programmers should build the infrastructure for the sound early to allow experimentation.
@@ -138,6 +158,7 @@ Audio Engineer
 Games Audio Engineers create the soundtrack for a game, including music, sound effects, character voices and spoken instructions
 * Denis
 * Rajik
+* Syed Aman
 
 MARKETING
 
@@ -149,14 +170,12 @@ Public Relations
 Social Media Manager
 Social networking sites are the new frontier of marketing, as most major consumer brands have implemented a social-networking presence online. The same is true for video games. At first, fans went online to bash or praise a new release, discuss game-play tactics, and look for cheats. Now the game developers and publishers are actively seeking your participation and conversation to grow their titles through your Twitter, Facebook, MySpace, and Tumblr accounts. But the Internet is vast. With new blogs and networking sites popping up constantly, companies require a web guru to keep tabs on it all: the social media manager.
 * Yoser Asitimbay
+* Syed Aman
 
 Community Manager
 The primary role of the community manager for a brand or company’s website is to cultivate a thriving, active membership through positive interaction. He or she engages visitors to the website and forums, creating excitement around the products and encouraging lively conversation between members. This person is also the online authority on the brand and moderates the community with attention to the vibe and personality of the company he or she represents.
-
-### PUBLICITY DIRECTOR
-Publicity, in terms of the larger marketing strategy, encompasses all free advertising gained through the mention of the product or brand through written reviews, news stories, or other radio, television, web, or print media. The director of publicity is responsible for the development of the overall publicity strategy concerning the client and is accountable for managing a staff of publicists assigned to manage the accounts of individual clients.
+* Syed Aman
 
 Publicist
 A large pool of similar divisions work within the entertainment industry to advertise, market, and promote bands, actors, movies, and TV shows to the public. Within this pool is the publicist. This individual may work in-house for a record label or film studio or for an outside publicity firm, but in either case publicists work hard to remain experts in the demographics and popular press of their geographic region or market segment.
-
-NOTE: If you're wondering what's Syed going to do, he's going to be doing everything
+* Syed Aman
