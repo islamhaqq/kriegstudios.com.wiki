@@ -31,3 +31,5 @@ The name stuck, Krieg Studios was formed, and now KS has moved onto even greater
 
 # Current Project
 KS is planning on working on multiple projects throughout its lifespan. However, the current and first project is the development of a virtual reality game. This is our entrance into the gaming industry; so it better be a damn fine one.
+
+Check out [About the Game: Timberlands](https://github.com/KriegStudios/kriegstudios.com/wiki/About-the-Game:-Timberlands) for more info
