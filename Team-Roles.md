@@ -3,14 +3,7 @@ Read the [Career Directory](http://getinmedia.com/industry/games) for more infor
 # ART
 Artists create the visual elements of a game, such as characters, scenery, objects, vehicles, surface textures and clothing. The art department is responsible for not just game art but also creation of marketing material and web design. Artists need to work closely with the programmers to make sure technical requirements are met and to drive the requirements for tools. They also need to collaborate with design to make sure the look and feel of the game is met.
 
-##### Art Director
-The art director at a game studio is responsible for reviewing all art assets for quality and continuity with the Creative Director's vision. This person supervises teams of artists, animators, and designers from concept to ship date. He or she is ultimately responsible for the aesthetics of the finished game.
-* Hyun Pak
-
 ## Character Art
-
-##### Lead Character Artist
-The lead character artist works under the supervision of the Art Director and Creative Director to lead the team of character artists in the creation of art assets and maintains the established aesthetic of the characters through the production process. The lead is both the artistic foreman and the technical master of the department. This person sets the tone for character creation and guides his or her staff in the continued development of their techniques.
 
 ##### Character Artist
 Video game graphics have evolved tremendously from the roving, pixelated yellow dot to the sophisticated 3-D characters in Modern Warfare. Studios rely on the artistic talents of character artists to drive the visual quality of the game, whether specializing in realistic human characters or amorphous creatures from another planet. The modern gamer is not satisfied with a good story and entertaining functionality alone—today’s player expects stunning art.
@@ -21,9 +14,6 @@ Video game graphics have evolved tremendously from the roving, pixelated yellow 
 
 ## Environment
 
-##### Lead Environment Artist
-The lead environment artist works under the management of the Art Director, and is responsible for supervising the staff of environment artists, tasked with supervising the creation of in-game scenery and assets like props, vehicles, buildings, and other architecture. Collaborates with Creative Director.
-
 ##### Environment Artist
 Games like the Final Fantasy series and Fable II are known for their exceptionally vivid environments. Video games present artists and designers with remarkable freedom to imagine expansive worlds that enhance the player’s experience and envelop the audience in a truly immersive universe.
 Rei Nagaoka
@@ -31,9 +21,6 @@ Gabriel Volk
 Nasibul
 
 ## Animation
-
-##### Lead Animator
-The lead animator at a game development studio is a mentor to the junior staff who guides and tutors the artists in evolving and developing their talent. This person is also the right hand of the animation director in supervising the staff toward completion of animation assets in a timely, efficient manner.
 
 ##### Animator
 Video game animators, like cartoon animators, are responsible for portraying movement and behavior. They bring to life characters and creatures, and apply their skills to objects, scenery, and environmental effects. Whether the game is as stylized asBatman: Arkham Asylum or a photorealistic stunner such as Modern Warfare, animators must create emotionally believable characters that allow the player to interact with the game in a realistic way. The way a tank traverses the terrain or Harley Quinn climbs the stairs must precisely mimic movement in real life.
@@ -57,14 +44,7 @@ Cinematics
 DESIGN
 The designer has the final say on decisions and is the go to if people are unsure. They also maintain the game design document to unify the team. A wiki is a great way to collaborate on the design document.
 
-Creative Director
-The creative director is responsible for the overall vision of the product: game play, visual style, story, audio assets, cinematics, and marketing materials. This person is often the creator of the game concept, and may serve as the primary designer. He or she works under the supervision of the Producer and is tasked with managing the teams of artists, designers, and programmers, interacting directly with senior supervisors of each department.
-Hyun Pak
-
 Game Design
-
-Lead Game Designer
-Manages gameplay design team and consults with the Creative Director.
 
 Game Designer
 Game Designers devise what a game consists of and how it plays, defining all the core elements
@@ -92,22 +72,16 @@ Muhsinun Chowdhury
 
 Level Design
 
-Lead Level Designer
-The exact purview of the lead (senior) level designer can vary by company and project, but this person is generally concerned with taking the game design documentation and supervising the design of all the possible gameplay events and actions that take place within each level. This person also oversees the design of the level environment, and may offer input on lighting, texture, and forms to the artists.
-Alejandro Javier
-
 Level Designer
 Level design, like the larger task of game development, is a collaborative process that integrates art assets, script elements, character interaction, and environment layout to create an exciting player experience. The job of the level designer is not simply to conceive of an idea for a level, but to take that idea and fully realize it in the 3-D environment.
 Nasibul
 Atiar Rahman
+Alejandro Javier
 
 PROGRAMMING
 Programming on an independent team is about more than just game development. The programming department will be responsible for tools and website development. They will also have to handle the creation of the installer.
 
 Gameplay Programming
-
-Lead Gameplay Programmer
-Lead Programmers lead the programming team responsible for creating all the game's computer code
 
 Gameplay Programmer
 Game Programmers design and write the computer code that runs and controls a game
@@ -132,9 +106,6 @@ Responsible for creating an online infrastructure for a game, and ensuring the s
 QUALITY ASSURANCE
 Without QA the game will be unplayable.  QA is another area that is good to share across the whole team.  The team should be playing the game constantly and fixing bugs as they go.  It is preferable to have non-programmers doing QA as it is easy for them to overlook issues in their own code.  Sharing the games with friends and having a beta-testing period is a great way to share the load.
 
-Lead QA Tester
-Game testing is an exact science, a process engineered to analyze a game objectively and pick out the harmful glitches that ruin the entertainment experience. To accomplish this mission requires a staff of meticulous and obsessive sleuths armed with keen eyes and an affinity for problem-solving.
-
 QA Tester
 People really do get paid to play video games: Quality assurance technicians, more commonly called game testers, help programmers and designers identify those obnoxious bugs that inevitably pop up during the development of a video game. Testers have a meticulous attention to detail, are compulsively methodical, and have the remarkable patience to repetitively play through a game to pick out every possible glitch—long after the initial novelty of the experience has passed.
 Muhsinun Chowdhury
@@ -152,9 +123,6 @@ Assistant Producers work with a game's production staff to ensure the timely del
 
 TECHNICAL  ART
 
-Tecnical Art Director
-Bridging the technology gap between game artists and programmers, the technical art director is primarily concerned with the development and implementation of tools to efficiently facilitate the creation of art assets with computer software, and the porting of those assets through the pipeline.
-
 Technical Artist
 Something of a hybrid between an artist and a programmer is the video game technical artist. This person works under the direction of the Art Director and Technical Art Director, and is responsible for the systems and tools associated with creating and porting art assets.
 * Nasibul Hossain
@@ -166,13 +134,10 @@ Working closely with the software engineers and systems engineers, technical wri
 AUDIO
 Often overlooked, sound is vitally important to give atmosphere to the game. Sound should not be left to the last minute as it will feel disconnected and won’t add as much to the game. The programmers should build the infrastructure for the sound early to allow experimentation.
 
-Lead Audio Engineer
-Every piece of audio embedded in a game passes through the hands of the audio lead. This person is responsible for compiling and designing sound effects, background score, and other audio assets that create a rich, fully immersive experience for the player.
-* Rajik
-
 Audio Engineer
 Games Audio Engineers create the soundtrack for a game, including music, sound effects, character voices and spoken instructions
 * Denis
+* Rajik
 
 MARKETING
 
