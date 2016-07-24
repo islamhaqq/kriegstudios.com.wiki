@@ -5,5 +5,3 @@ Welcome to the Krieg Studios wiki page! This is KS' encyclopedia for everything 
 
 ## Newbies
 If you're new to Krieg Studios, welcome to the crew! We are all extremely glad to have you in the team! Make yourself at home. Seriously though, we are a friendly bunch here. It'll be fun! I hope you're excited as much as we are.
-
-In the meantime, check out how to [Newbies: Getting Started](https://github.com/KriegStudios/KriegStudios/wiki/Newbies:-Getting-Started).
