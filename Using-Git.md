@@ -34,20 +34,7 @@ GitHub is the most popular Git repository hosting service out there. There's a g
 ### GitLab
 Its almost the same thing as GitHub, just a little different. The community is smaller, but they offer 10GB worth of LFS unlike GitHub's 1GB.
 
-# Getting Started Working on the Game
-Yeah yeah, you know how Git works and you want to get started. So how do you do it?
-
-## Gain Access to KS Repositories by Making an Account
-Since we are using two Git repo hosting services, GitHub and GitLab, you'll need to make accounts for both. Krieg Studios' repository is privately hosted in GitHub and GitLab. So in order to gain access to them to start collaborating, you need to make an account to get started.
-
-1. Make an account for GitHub and as well as GitLab.
-2. Message Syed and give him your username so you may be added to the repo.
-3. On GitHub, you need to accept the invite. On GitLab, you are automatically accepted.
-
-## Visiting the Repositories Online
-This is where all the magic is located. You can see the history of the whole Krieg Studios game project. You can see everything here:
-* [On GitHub](https://github.com/KriegStudios)
-* [On GitLab](https://gitlab.com/SyedAman/ks-vr-game)
+# Using Git
 
 ## Downloading Git
 You may look at the repositories online, but you can't actually use it. In order to actually use the Git repository you now have access to, you need to download Git. 
@@ -123,3 +110,46 @@ We use HTTPS secured repositories. This requires you to [cache your credentials 
 ```
 $ git config --global credential.helper wincred
 ```
+
+# Getting Started Working on the Game
+Yeah yeah, you know how Git works and you want to get started working on the game. So how do you do it?
+
+## First Visit the KS Repositories Online
+This is where all the magic is located. You can see the history of the whole Krieg Studios game project. You can see everything here. Basically, this is the online representation of our project, without it downloaded locally in your computer. So you can't actually start working just yet, but you _CAN_ see the GitHub repo but not the GitLab repo! 
+
+Note you won't even have read access to the GitLab repo because it's private unless you're added as a collaborator. The GitHub repo is public and therefore you can see it without being added as a collaborator.
+
+Check out the repositories online:
+* [Main KS UE4 Project On GitLab](https://gitlab.com/SyedAman/ks-vr-game)
+* [KS Website and Wiki On GitHub which you're kinda looking at right now](https://github.com/KriegStudios/kriegstudios.com)
+
+## Then Gain Access to KS Repositories by Making an Account
+Since we are using two Git repo hosting services, GitHub and GitLab, you'll need to make accounts for both. Krieg Studios' repository is privately hosted in GitLab and publically on GitHub. So in order to gain access to them to start collaborating, you need to make an account to get started. Then you need to be added by an admin to the team member/collaborator list.
+
+1. Make an account for GitHub
+2. Make an account for GitLab
+3. Message Syed and give him your username so you may be added to the repo.
+4. On GitHub, you need to accept the invite. The invite may be hard to find, but it's there.
+5. On GitLab, you are automatically accepted.
+
+## Clone That Shit
+The main repository, the Unreal Engine 4 project, is located in GitLab. So clone the repo in a good place in your computer. Just change directory to wherever you wanna download it and input this command in the Git Bash terminal.
+
+This will most likely ask for login information. Just type in the email and password that you use to login to GitLab.
+```
+$ git clone https://gitlab.com/SyedAman/ks-vr-game.git
+```
+
+Unlike the GitLab link that clones the UE4 project, this clones the kriegstudios.com website. If you want to work on the website, go ahead:
+```
+$ git clone https://github.com/KriegStudios/kriegstudios.com.git
+```
+
+# Finally, Launch the KS UE4 Game Project!
+Once you cloned the GitLab repo, you have the copy of the game that everyone else is using. Isn't that cool!? Anyways... now it's to overcome some more technical hurdles, lmao.
+
+## Download Visual Studio Code
+In order to build the UE4 project properly you need Visual Studio Community Edition (even if you aren't a programmer or if you will never use Visual Studio) simply because other people will be using it and because you're sharing ONE KS project, not separate ones for programmers and designers.
+
+## Build the UE4 Project
+Double click the only .ue4project file in the cloned repo. It will build the UE4 project, hopefully (fingers crossed). Report it if you can't build.
